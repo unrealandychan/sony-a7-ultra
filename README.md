@@ -1,7 +1,9 @@
-> ### ⚡ Sony A7 Ultra — Unified Cross-Generation A7 Toolkit
-> Built on top of **PMCA-RE RELOADED**, adding **RAM-only Open Gate workflows** (A7 IV / A7C II / A7S III), **anti-brick safety gates** (FW lock, PMCA XML-icon bootloop check, JP CN-font guard), and a **16-recipe Fujifilm & Ricoh GR Film Engine** (`.cube`, `.a7look`, Recipe Lab v3, `sonyalpha-film` `.bin`).
+> ### ⚡ Sony A7 Ultra v1.1 — Unified Cross-Generation Sony Alpha Toolkit
+> **Language / 語言**：[**English**](README_A7_ULTRA.md) | [**繁體中文**](README.zh-TW.md) | [**简体中文**](README.zh-CN.md)
 >
-> 👉 **[Sony A7 Ultra Flagship README (EN / 雙語總覽)](README_A7_ULTRA.md)** · **[繁體中文完整指南](docs/A7_ULTRA_GUIDE.zh-TW.md)** · **[Safety & Recovery Manual](docs/SAFETY_AND_RECOVERY.md)**
+> Built on top of **PMCA-RE RELOADED**, supporting **14 Sony Alpha & Cinema Line models** (A7 IV, A7C II, A7S III, A7R V, A7 III, A7R III, A7R IV, A7C, A7R II, A7 II, A7S II, FX3, FX30, A6700) with **RAM-only Open Gate workflows**, **anti-brick safety gates** (FW lock, PMCA XML-icon bootloop check, JP CN-font guard), a **16-recipe Fujifilm & Ricoh GR Film Engine** (`.cube`, `.a7look`, Recipe Lab v3, `sonyalpha-film` `.bin`), **custom `.cube` cross-gen converter**, **zero-dep EXIF shutter diagnostics**, **one-command SD card packager**, and a **local darkroom Web Studio** (`python3 -m a7ultra studio`).
+>
+> 👉 **[English Flagship README](README_A7_ULTRA.md)** · **[繁體中文 README](README.zh-TW.md)** · **[简体中文 README](README.zh-CN.md)** · **[Safety & Recovery Manual](docs/SAFETY_AND_RECOVERY.md)**
 >
 > ---
 

@@ -110,7 +110,7 @@ def _cmd_matrix(args: argparse.Namespace) -> int:
             )
         )
 
-    print(f"Sony A7 Ultra v{__version__} — Supported A7 Capability Matrix ({len(cameras)} models)")
+    print(f"Sony A7 Ultra v{__version__} — Supported Sony Alpha Capability Matrix ({len(cameras)} models)")
     print()
     print(_format_table(headers, rows))
     return 0
@@ -356,6 +356,113 @@ def _cmd_adapter_fetch(args: argparse.Namespace) -> int:
     return 0
 
 
+def _cmd_shutter(args: argparse.Namespace) -> int:
+    from a7ultra.exif_tool import inspect_photo
+
+    try:
+        report = inspect_photo(args.photo_path)
+    except (FileNotFoundError, OSError, ValueError) as exc:
+        print(f"Error: {exc}", file=sys.stderr)
+        return 1
+
+    make = getattr(report, "make", None) or "(unknown)"
+    model = getattr(report, "model", None) or "(unknown)"
+    shutter_count = getattr(report, "shutter_count", None)
+    software = getattr(report, "software", None) or "(unknown)"
+    lens_model = getattr(report, "lens_model", None) or "(unknown)"
+
+    print(f"=== Sony EXIF & Shutter Count Diagnostics: {args.photo_path} ===")
+    print(f"Make          : {make}")
+    print(f"Model         : {model}")
+    print(
+        f"Shutter Count : {shutter_count:,}"
+        if isinstance(shutter_count, int)
+        else "Shutter Count : (not found in MakerNote Tag 0x9050)"
+    )
+    print(f"Software / FW : {software}")
+    print(f"Lens          : {lens_model}")
+
+    matched_code = getattr(report, "canonical_model", None) or getattr(report, "matched_model", None) or (
+        model if model != "(unknown)" else None
+    )
+    cam: CameraProfile | None = None
+    if matched_code:
+        try:
+            cam = get_camera(matched_code)
+        except KeyError:
+            cam = None
+
+    if cam is not None:
+        print(f"\nMatched Sony A7 Ultra Profile: {cam.marketing_name} ({cam.model})")
+        print(f"  Generation / SoC : {cam.generation} / {cam.soc}")
+        print(
+            f"  OpenGate         : {'Supported' if cam.opengate_supported else 'Not Supported'} — {cam.opengate_mode}"
+        )
+        print(
+            f"  Jailbreak / PMCA : {'Supported' if cam.jailbreak_supported else 'Not Supported'} — {cam.jailbreak_mode}"
+        )
+        print(f"  Film Backends    : {', '.join(cam.film_backends)}")
+        print(f"  Film Summary     : {cam.film_summary}")
+    else:
+        print("\nMatched Sony A7 Ultra Profile: (not in 14-model registry)")
+    return 0
+
+
+def _cmd_lut_convert(args: argparse.Namespace) -> int:
+    from a7ultra.lut_converter import convert_lut_file
+
+    try:
+        outputs = convert_lut_file(args.cube_path, args.to, args.out)
+    except (FileNotFoundError, OSError, ValueError) as exc:
+        print(f"Error: {exc}", file=sys.stderr)
+        return 1
+
+    print(f"Converted LUT '{args.cube_path}' (target: {args.to}) into '{args.out}':")
+    if isinstance(outputs, dict):
+        for fmt_label, out_path in outputs.items():
+            print(f"  [{fmt_label}] {out_path}")
+    else:
+        print(f"  {outputs}")
+    return 0
+
+
+def _cmd_pack(args: argparse.Namespace) -> int:
+    from a7ultra.sdcard_pack import build_sd_pack
+
+    recipe_ids: list[str] | None = None
+    if args.recipes:
+        recipe_ids = [item.strip() for item in args.recipes.split(",") if item.strip()]
+
+    try:
+        result = build_sd_pack(args.model, args.out, recipes=recipe_ids)
+    except (KeyError, ValueError, OSError) as exc:
+        print(f"Error: {exc}", file=sys.stderr)
+        return 1
+
+    model_label = result.get("model", args.model) if isinstance(result, dict) else args.model
+    out_dir = result.get("out_dir", args.out) if isinstance(result, dict) else args.out
+    files = result.get("files", []) if isinstance(result, dict) else []
+    checksum_file = (
+        result.get("checksums_path") or result.get("checksum_file") or result.get("sha256sums")
+        if isinstance(result, dict)
+        else None
+    )
+
+    print(f"Built Sony A7 Ultra SD Card Pack for {model_label}:")
+    print(f"  Output Dir  : {out_dir}")
+    print(f"  Files Count : {len(files)}")
+    if checksum_file:
+        print(f"  SHA256SUMS  : {checksum_file}")
+    return 0
+
+
+def _cmd_studio(args: argparse.Namespace) -> int:
+    from a7ultra.studio import run_studio
+
+    run_studio(host=args.host, port=args.port, open_browser=args.open)
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="a7ultra",
@@ -375,7 +482,7 @@ def build_parser() -> argparse.ArgumentParser:
     # matrix
     p_matrix = subparsers.add_parser(
         "matrix",
-        help="Show full capability matrix across all 8 Sony A7 models.",
+        help="Show full capability matrix across all 14 Sony Alpha models.",
     )
     p_matrix.add_argument("--json", action="store_true", help="Output matrix as JSON.")
     p_matrix.set_defaults(func=_cmd_matrix)
@@ -485,6 +592,72 @@ def build_parser() -> argparse.ArgumentParser:
         help="Show exact git commands and license notice without cloning.",
     )
     p_adapter_fetch.set_defaults(func=_cmd_adapter_fetch)
+
+    # shutter
+    p_shutter = subparsers.add_parser(
+        "shutter",
+        help="Inspect Sony JPEG/ARW EXIF, mechanical shutter count, and matched capabilities.",
+    )
+    p_shutter.add_argument("photo_path", help="Path to a Sony JPEG or ARW photo.")
+    p_shutter.set_defaults(func=_cmd_shutter)
+
+    # lut
+    p_lut = subparsers.add_parser(
+        "lut",
+        help="Convert custom .cube 3D LUTs across Sony camera generations.",
+    )
+    lut_sub = p_lut.add_subparsers(dest="lut_command", required=True)
+
+    p_lut_convert = lut_sub.add_parser(
+        "convert",
+        help="Convert a .cube LUT to .a7look, pmca-bin, cube17, or all formats.",
+    )
+    p_lut_convert.add_argument("cube_path", help="Path to the input .cube 3D LUT file.")
+    p_lut_convert.add_argument(
+        "--to",
+        required=True,
+        choices=["a7look", "pmca-bin", "cube17", "all"],
+        help="Target output format.",
+    )
+    p_lut_convert.add_argument("--out", required=True, help="Output directory.")
+    p_lut_convert.set_defaults(func=_cmd_lut_convert)
+
+    # pack
+    p_pack = subparsers.add_parser(
+        "pack",
+        help="Build a ready-to-copy SD card pack with SHA256SUMS for a camera model.",
+    )
+    p_pack.add_argument("model", help="Camera model or alias (e.g. a7iv, a7cii, a7r2, fx30).")
+    p_pack.add_argument("--out", required=True, help="Output directory for the SD card pack.")
+    p_pack.add_argument(
+        "--recipes",
+        default=None,
+        help="Optional comma-separated list of recipe IDs (e.g. fuji-classic-chrome,ricoh-gr-positive).",
+    )
+    p_pack.set_defaults(func=_cmd_pack)
+
+    # studio
+    p_studio = subparsers.add_parser(
+        "studio",
+        help="Launch the local zero-dependency Sony A7 Ultra Web Studio.",
+    )
+    p_studio.add_argument(
+        "--host",
+        default="127.0.0.1",
+        help="Bind host address (default: 127.0.0.1).",
+    )
+    p_studio.add_argument(
+        "--port",
+        type=int,
+        default=8765,
+        help="Bind TCP port (default: 8765).",
+    )
+    p_studio.add_argument(
+        "--open",
+        action="store_true",
+        help="Automatically open the Web Studio in the default browser.",
+    )
+    p_studio.set_defaults(func=_cmd_studio)
 
     return parser
 

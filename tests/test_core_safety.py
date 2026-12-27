@@ -35,9 +35,9 @@ def _make_apk(path: str, entries: dict[str, bytes]) -> str:
 
 class TestRegistry(unittest.TestCase):
     def test_version_exported(self) -> None:
-        self.assertEqual(a7ultra.__version__, "1.0.0")
+        self.assertEqual(a7ultra.__version__, "1.1.0")
 
-    def test_all_eight_cameras_registered(self) -> None:
+    def test_all_fourteen_cameras_registered(self) -> None:
         expected = {
             "ILCE-7M4",
             "ILCE-7CM2",
@@ -47,9 +47,15 @@ class TestRegistry(unittest.TestCase):
             "ILCE-7RM2",
             "ILCE-7M2",
             "ILCE-7SM2",
+            "ILCE-7RM5",
+            "ILCE-7RM4",
+            "ILCE-7C",
+            "ILME-FX3",
+            "ILME-FX30",
+            "ILCE-6700",
         }
         self.assertEqual(set(CAMERA_REGISTRY.keys()), expected)
-        self.assertEqual(len(list_cameras()), 8)
+        self.assertEqual(len(list_cameras()), 14)
 
     def test_alias_normalization(self) -> None:
         cases = {
@@ -71,6 +77,20 @@ class TestRegistry(unittest.TestCase):
             "a7m2": "ILCE-7M2",
             "a7s2": "ILCE-7SM2",
             "a7sii": "ILCE-7SM2",
+            "a7r5": "ILCE-7RM5",
+            "a7rv": "ILCE-7RM5",
+            "ILCE-7RM5": "ILCE-7RM5",
+            "a7r4": "ILCE-7RM4",
+            "a7riv": "ILCE-7RM4",
+            "ILCE-7RM4": "ILCE-7RM4",
+            "a7c": "ILCE-7C",
+            "ILCE-7C": "ILCE-7C",
+            "fx3": "ILME-FX3",
+            "ILME-FX3": "ILME-FX3",
+            "fx30": "ILME-FX30",
+            "ILME-FX30": "ILME-FX30",
+            "a6700": "ILCE-6700",
+            "ILCE-6700": "ILCE-6700",
         }
         for alias, expected in cases.items():
             with self.subTest(alias=alias):
@@ -117,6 +137,14 @@ class TestRegistry(unittest.TestCase):
         self.assertEqual(
             UPSTREAM_ADAPTERS["sony-cxd90014-swd-recovery"].commit_sha,
             "cd017e6a977f4202c9b8802dd36ddd5b4c6dee3c",
+        )
+        self.assertEqual(
+            UPSTREAM_ADAPTERS["sony-a7r5-custom-firmware"].commit_sha,
+            "a6dec4bce5acfb8f12c6cd87169fda7704564b2a",
+        )
+        self.assertEqual(
+            UPSTREAM_ADAPTERS["pilot-sd-runtime"].commit_sha,
+            "827b900199ba74097aa2d82a7f40c52d79c9abd2",
         )
 
 

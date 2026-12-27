@@ -1,0 +1,29 @@
+name: Sony A7 Ultra CI
+
+on:
+  push:
+    branches: ["main", "master"]
+  pull_request:
+
+jobs:
+  test:
+    name: Python Unit Tests & CLI Smoke Tests
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run unit tests
+        run: python3 -m unittest discover -s tests -v
+
+      - name: CLI smoke tests
+        run: |
+          python3 -m a7ultra matrix
+          python3 -m a7ultra film list
+          python3 -m a7ultra adapter list
