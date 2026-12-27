@@ -1,0 +1,17 @@
+format: 3
+id: fuji-provia
+name: PROVIA / Standard
+brand: Fujifilm
+creative_style: Standard
+style_contrast: 0
+style_saturation: 1
+style_sharpness: 0
+wb_mode: AWB
+wb_kelvin: 5500
+wb_ab: 0
+wb_gm: 0
+ev: +0.0
+dro: Auto
+picture_effect: Off
+gamma: Still
+color_mode: Still

@@ -1,0 +1,486 @@
+{
+  "schema": "sony-a7-ultra-presets-manifest/1",
+  "recipe_count": 16,
+  "recipes": [
+    {
+      "id": "fuji-classic-chrome",
+      "name": "Classic Chrome",
+      "zh_name": "經典正片 (Classic Chrome)",
+      "brand": "Fujifilm",
+      "category": "Documentary / Street",
+      "is_monochrome": false,
+      "artifacts": {
+        "cube_17": {
+          "path": "cube_17/fuji-classic-chrome.cube",
+          "size_bytes": 132789,
+          "sha256": "42cca3a1ae643f49762eaaf7dc4609e036c8f0573ff715a6f7ff009f8085e2b7"
+        },
+        "a7look": {
+          "path": "a7look/fuji-classic-chrome.a7look",
+          "size_bytes": 1985,
+          "sha256": "17a3a76692dd858b38f294a0dda6efba965cad1a4db2bf16decd0971d44fe5cc"
+        },
+        "pmca_recipe_lab": {
+          "path": "pmca_recipe_lab/fuji-classic-chrome.txt",
+          "size_bytes": 276,
+          "sha256": "8ffef3dd4a2d213a1f55c334017f3fe64ef0706736a4d6311b1662e6222a1e96"
+        },
+        "pmca_lut_bin": {
+          "path": "pmca_lut_bin/fuji-classic-chrome.bin",
+          "size_bytes": 4136,
+          "sha256": "114789987b8250d3f28d73ab62e16ec5c178944671afb6376607246f2a9e05e7"
+        }
+      }
+    },
+    {
+      "id": "fuji-classic-neg",
+      "name": "Classic Negative",
+      "zh_name": "經典負片 (Classic Neg)",
+      "brand": "Fujifilm",
+      "category": "Analog Negative / Street",
+      "is_monochrome": false,
+      "artifacts": {
+        "cube_17": {
+          "path": "cube_17/fuji-classic-neg.cube",
+          "size_bytes": 132793,
+          "sha256": "6db9f60e1c691fd6f552d97a74fb310c136b2ed79dfe39e5c5ef5715d5b3e655"
+        },
+        "a7look": {
+          "path": "a7look/fuji-classic-neg.a7look",
+          "size_bytes": 1981,
+          "sha256": "4952436c98cd9975f8b48581253787e5ce8f8384f633720910fa85b1c703777a"
+        },
+        "pmca_recipe_lab": {
+          "path": "pmca_recipe_lab/fuji-classic-neg.txt",
+          "size_bytes": 268,
+          "sha256": "536144c622bc8146127933ac7244577a7bfd2f66e84dd83358e96b0523a52289"
+        },
+        "pmca_lut_bin": {
+          "path": "pmca_lut_bin/fuji-classic-neg.bin",
+          "size_bytes": 4136,
+          "sha256": "1e6bc80c627af083b5621f3bd883280a168604a604f882170180defd29cc5a02"
+        }
+      }
+    },
+    {
+      "id": "fuji-classic-cuban-neg",
+      "name": "Classic Cuban Negative",
+      "zh_name": "古巴負片 (Classic Cuban Neg)",
+      "brand": "Fujifilm",
+      "category": "Warm Street / Editorial",
+      "is_monochrome": false,
+      "artifacts": {
+        "cube_17": {
+          "path": "cube_17/fuji-classic-cuban-neg.cube",
+          "size_bytes": 132805,
+          "sha256": "96671f0b57521c032d994f03b12e3b4bdcf8c85c146dafeec624bfa3097ecf3d"
+        },
+        "a7look": {
+          "path": "a7look/fuji-classic-cuban-neg.a7look",
+          "size_bytes": 1999,
+          "sha256": "3df7de134d0122c6a7d2e4a5c9efbbd3d4ee3cbc4f5b917e9cbad245aa467586"
+        },
+        "pmca_recipe_lab": {
+          "path": "pmca_recipe_lab/fuji-classic-cuban-neg.txt",
+          "size_bytes": 280,
+          "sha256": "f17b857c41a24a26f607fb781e1460688649a71a2f76f943fe8489d2fdde4ef5"
+        },
+        "pmca_lut_bin": {
+          "path": "pmca_lut_bin/fuji-classic-cuban-neg.bin",
+          "size_bytes": 4136,
+          "sha256": "cb44435722c5d908cb7d7c9c753b1a0032174d09c8c4cfb896455023427ae4c7"
+        }
+      }
+    },
+    {
+      "id": "fuji-nostalgic-neg",
+      "name": "Nostalgic Negative",
+      "zh_name": "懷舊負片 (Nostalgic Neg)",
+      "brand": "Fujifilm",
+      "category": "American New Color / Portrait",
+      "is_monochrome": false,
+      "artifacts": {
+        "cube_17": {
+          "path": "cube_17/fuji-nostalgic-neg.cube",
+          "size_bytes": 132797,
+          "sha256": "78b42f78c82cceba30530e8f11c53732e7a647c8fd4a148e792fad44f484443e"
+        },
+        "a7look": {
+          "path": "a7look/fuji-nostalgic-neg.a7look",
+          "size_bytes": 1987,
+          "sha256": "d8fe04885d176b15420c61b2ae9f230eee0368f4d9f02b068c3d9ba970dc3d83"
+        },
+        "pmca_recipe_lab": {
+          "path": "pmca_recipe_lab/fuji-nostalgic-neg.txt",
+          "size_bytes": 275,
+          "sha256": "97c8e27284ce7ad394aff3eaed5a12a7e566ba90a9a1f4d5fe2005aa4ade2e02"
+        },
+        "pmca_lut_bin": {
+          "path": "pmca_lut_bin/fuji-nostalgic-neg.bin",
+          "size_bytes": 4136,
+          "sha256": "fc10d4093e5b1d156b7374ff73d99310affb703f93a9493d5c67c5cb610fc4f3"
+        }
+      }
+    },
+    {
+      "id": "fuji-reala-ace",
+      "name": "REALA ACE",
+      "zh_name": "真實負片 (REALA ACE)",
+      "brand": "Fujifilm",
+      "category": "Faithful / All-Purpose",
+      "is_monochrome": false,
+      "artifacts": {
+        "cube_17": {
+          "path": "cube_17/fuji-reala-ace.cube",
+          "size_bytes": 132779,
+          "sha256": "0c39aaf4daa551799a776573cb4d8c7247a72dae309b35047baa75bb0d7d3305"
+        },
+        "a7look": {
+          "path": "a7look/fuji-reala-ace.a7look",
+          "size_bytes": 1970,
+          "sha256": "37f00adda157ae0aef0dccf908327ff5f44f67a1100a0715ba5c76a54510b77a"
+        },
+        "pmca_recipe_lab": {
+          "path": "pmca_recipe_lab/fuji-reala-ace.txt",
+          "size_bytes": 260,
+          "sha256": "6bd818b4690d5ceee92b9aa43a61ef01364da9e6e2fa1fe1f8f54c2e999eeb96"
+        },
+        "pmca_lut_bin": {
+          "path": "pmca_lut_bin/fuji-reala-ace.bin",
+          "size_bytes": 4136,
+          "sha256": "1d99c49cf55bf5b04cb2a893bc65755198e8469e2eac4934cea62fcd52ee1cb8"
+        }
+      }
+    },
+    {
+      "id": "fuji-velvia",
+      "name": "Velvia / Vivid",
+      "zh_name": "鮮豔正片 (Velvia)",
+      "brand": "Fujifilm",
+      "category": "Landscape / Slide",
+      "is_monochrome": false,
+      "artifacts": {
+        "cube_17": {
+          "path": "cube_17/fuji-velvia.cube",
+          "size_bytes": 132789,
+          "sha256": "2d21c72d945e306b79ba513d7f9d2aaf6ffbf784d3cbeeec507969eae96da060"
+        },
+        "a7look": {
+          "path": "a7look/fuji-velvia.a7look",
+          "size_bytes": 1969,
+          "sha256": "3b2a645d7399de150a631d3baeefc0625f9e8780fdd6c1f61cbab2106f624a0b"
+        },
+        "pmca_recipe_lab": {
+          "path": "pmca_recipe_lab/fuji-velvia.txt",
+          "size_bytes": 263,
+          "sha256": "cbbfc662133b166f49eb040b987338f950ef0a78eef9c1990e1decac95b08b04"
+        },
+        "pmca_lut_bin": {
+          "path": "pmca_lut_bin/fuji-velvia.bin",
+          "size_bytes": 4136,
+          "sha256": "a4848af01ab96cbc2028a91de6ae4e9cb9f67fecd3e1d2cb11e7e32bd85d4837"
+        }
+      }
+    },
+    {
+      "id": "fuji-provia",
+      "name": "PROVIA / Standard",
+      "zh_name": "標準正片 (PROVIA)",
+      "brand": "Fujifilm",
+      "category": "Standard / Balanced",
+      "is_monochrome": false,
+      "artifacts": {
+        "cube_17": {
+          "path": "cube_17/fuji-provia.cube",
+          "size_bytes": 132795,
+          "sha256": "d9251c4e8807364758b5cab209ac3f5326106cee0558d4a338cdd85e7b558b7b"
+        },
+        "a7look": {
+          "path": "a7look/fuji-provia.a7look",
+          "size_bytes": 1972,
+          "sha256": "acda2c8fedd1bbc88b747ca73d4a89b94863d18f34de8b719c2ab5b8f6469fc7"
+        },
+        "pmca_recipe_lab": {
+          "path": "pmca_recipe_lab/fuji-provia.txt",
+          "size_bytes": 265,
+          "sha256": "a30973c463bd227b06e9f68307fdbe6becba85a62a15ce914c393380cb7bc1e2"
+        },
+        "pmca_lut_bin": {
+          "path": "pmca_lut_bin/fuji-provia.bin",
+          "size_bytes": 4136,
+          "sha256": "4a904af9ed1f3ad0668c339a95e899ce341eb26c815807c17933f7966ad00ac3"
+        }
+      }
+    },
+    {
+      "id": "fuji-astia",
+      "name": "ASTIA / Soft",
+      "zh_name": "柔和正片 (ASTIA)",
+      "brand": "Fujifilm",
+      "category": "Portrait / Fashion",
+      "is_monochrome": false,
+      "artifacts": {
+        "cube_17": {
+          "path": "cube_17/fuji-astia.cube",
+          "size_bytes": 132785,
+          "sha256": "140ea6195e41eaefe47a73ed6fb2e62f112066078b3e90c1d0d283c60c4914ea"
+        },
+        "a7look": {
+          "path": "a7look/fuji-astia.a7look",
+          "size_bytes": 1965,
+          "sha256": "5b7ed334afeb08e3d397a271c128eb13a20ad3cdf2e6145eefe7e44ee16376d0"
+        },
+        "pmca_recipe_lab": {
+          "path": "pmca_recipe_lab/fuji-astia.txt",
+          "size_bytes": 260,
+          "sha256": "ea0dceae71473ebf43675b7540c56f5f060a4c0705d547ca5434c13d7b07af65"
+        },
+        "pmca_lut_bin": {
+          "path": "pmca_lut_bin/fuji-astia.bin",
+          "size_bytes": 4136,
+          "sha256": "705849e25a648e9d7b2b687ebec5e44499246605f9acdf333b4a94d38d0667c6"
+        }
+      }
+    },
+    {
+      "id": "fuji-eterna",
+      "name": "ETERNA / Cinema",
+      "zh_name": "電影風格 (ETERNA)",
+      "brand": "Fujifilm",
+      "category": "Cinema / Video",
+      "is_monochrome": false,
+      "artifacts": {
+        "cube_17": {
+          "path": "cube_17/fuji-eterna.cube",
+          "size_bytes": 132791,
+          "sha256": "ffc5c7751c6b37001f0a328b22b114eafb2fba955776d32d342e46e963a97258"
+        },
+        "a7look": {
+          "path": "a7look/fuji-eterna.a7look",
+          "size_bytes": 1970,
+          "sha256": "f5ebc494e4bebdbd3d476f22f8842497feaec58446169178b832eb3a40b7ee66"
+        },
+        "pmca_recipe_lab": {
+          "path": "pmca_recipe_lab/fuji-eterna.txt",
+          "size_bytes": 271,
+          "sha256": "0d85433beca564023ec72c4c661ad2f070e9e40ff3a71798d0ee57fb9335ea0d"
+        },
+        "pmca_lut_bin": {
+          "path": "pmca_lut_bin/fuji-eterna.bin",
+          "size_bytes": 4136,
+          "sha256": "f74b9d758d59755fdc2326087184057c842b5ab9588c5760dbc4ddef0a85e82f"
+        }
+      }
+    },
+    {
+      "id": "fuji-acros-r",
+      "name": "ACROS + R Filter",
+      "zh_name": "ACROS 紅鏡黑白 (ACROS+R)",
+      "brand": "Fujifilm",
+      "category": "Monochrome / Fine Art",
+      "is_monochrome": true,
+      "artifacts": {
+        "cube_17": {
+          "path": "cube_17/fuji-acros-r.cube",
+          "size_bytes": 132793,
+          "sha256": "f41d6d9d54fe1ed28bca942474921d29dcde907cc6ce60938e7b616470323392"
+        },
+        "a7look": {
+          "path": "a7look/fuji-acros-r.a7look",
+          "size_bytes": 1979,
+          "sha256": "9e6795a2dad70f780802ac5fdaee95af150ca384b540e1a4580697cdaa91241a"
+        },
+        "pmca_recipe_lab": {
+          "path": "pmca_recipe_lab/fuji-acros-r.txt",
+          "size_bytes": 257,
+          "sha256": "265d8f4ea66e97e18266613795c45cf2fc6edf390effc0596666e67c659071fe"
+        },
+        "pmca_lut_bin": {
+          "path": "pmca_lut_bin/fuji-acros-r.bin",
+          "size_bytes": 4136,
+          "sha256": "407d73ed435ab520e0b74fe2bb00c9eb7131cb41090b39334cb8622dfba06741"
+        }
+      }
+    },
+    {
+      "id": "ricoh-gr-positive",
+      "name": "GR Positive Film",
+      "zh_name": "理光 GR 正片 (Positive Film)",
+      "brand": "Ricoh GR",
+      "category": "Street / Signature",
+      "is_monochrome": false,
+      "artifacts": {
+        "cube_17": {
+          "path": "cube_17/ricoh-gr-positive.cube",
+          "size_bytes": 132793,
+          "sha256": "6bbf3819f4de65e741c41b028bd6b2912f648456b1b6b1fd0547f55a812335c9"
+        },
+        "a7look": {
+          "path": "a7look/ricoh-gr-positive.a7look",
+          "size_bytes": 1988,
+          "sha256": "f479bd149a02e8b50c936068fe8a66ebe940702be8b63b412ad78845ef40c315"
+        },
+        "pmca_recipe_lab": {
+          "path": "pmca_recipe_lab/ricoh-gr-positive.txt",
+          "size_bytes": 268,
+          "sha256": "0da1f71953497f41e72a29eff59ab3831753d0fdaab1da406609a01429fd8b80"
+        },
+        "pmca_lut_bin": {
+          "path": "pmca_lut_bin/ricoh-gr-positive.bin",
+          "size_bytes": 4136,
+          "sha256": "32d396c1a1b3ff5a670489a0c34b6ae5473e3acd250143009be1de9b3f8427cd"
+        }
+      }
+    },
+    {
+      "id": "ricoh-gr-negative",
+      "name": "GR Negative Film",
+      "zh_name": "理光 GR 負片 (Negative Film)",
+      "brand": "Ricoh GR",
+      "category": "Street / Everyday",
+      "is_monochrome": false,
+      "artifacts": {
+        "cube_17": {
+          "path": "cube_17/ricoh-gr-negative.cube",
+          "size_bytes": 132793,
+          "sha256": "bbeba5fce7b6eeb33844a41aa51ab7f0f9215926e864597844e8cf155be7a05b"
+        },
+        "a7look": {
+          "path": "a7look/ricoh-gr-negative.a7look",
+          "size_bytes": 1988,
+          "sha256": "222295701195d28461a8de7c5b299bf96c5eaf61418e3b4ebaab5800b3c98205"
+        },
+        "pmca_recipe_lab": {
+          "path": "pmca_recipe_lab/ricoh-gr-negative.txt",
+          "size_bytes": 275,
+          "sha256": "9f84b30c44f9ffc7df4121001ed77be03019cc8010aa6b7aaedd1ea94c967c12"
+        },
+        "pmca_lut_bin": {
+          "path": "pmca_lut_bin/ricoh-gr-negative.bin",
+          "size_bytes": 4136,
+          "sha256": "b2719cb8dd1b5b819d2ba37686f6444fb34abbd51a0de8826415dc1b2d36cba4"
+        }
+      }
+    },
+    {
+      "id": "ricoh-gr-hi-bw",
+      "name": "GR Hi-Contrast B&W",
+      "zh_name": "理光 GR 高反差黑白 (Hi-Contrast B&W)",
+      "brand": "Ricoh GR",
+      "category": "Monochrome / Street",
+      "is_monochrome": true,
+      "artifacts": {
+        "cube_17": {
+          "path": "cube_17/ricoh-gr-hi-bw.cube",
+          "size_bytes": 132797,
+          "sha256": "545d1f0513b91be95a33b87238c642771f06cefdfa168eb81d2966833e5016b3"
+        },
+        "a7look": {
+          "path": "a7look/ricoh-gr-hi-bw.a7look",
+          "size_bytes": 1998,
+          "sha256": "0e313b72fe716a25bbe664406cb73ba7d8d25eda45e1af5b9ce97c946e86d750"
+        },
+        "pmca_recipe_lab": {
+          "path": "pmca_recipe_lab/ricoh-gr-hi-bw.txt",
+          "size_bytes": 264,
+          "sha256": "a5dc8c32cde299f1a991bbe1c598573c07b0d674d489688c66432452de077219"
+        },
+        "pmca_lut_bin": {
+          "path": "pmca_lut_bin/ricoh-gr-hi-bw.bin",
+          "size_bytes": 4136,
+          "sha256": "43b19c68c8199fa5cfeea7e3fbcc3053656acb470156cec4799045b29c18c79a"
+        }
+      }
+    },
+    {
+      "id": "ricoh-gr-bleach-bypass",
+      "name": "GR Bleach Bypass",
+      "zh_name": "理光 GR 跳漂 (Bleach Bypass)",
+      "brand": "Ricoh GR",
+      "category": "Cinema / Gritty",
+      "is_monochrome": false,
+      "artifacts": {
+        "cube_17": {
+          "path": "cube_17/ricoh-gr-bleach-bypass.cube",
+          "size_bytes": 132793,
+          "sha256": "cc20f5dedad6d4458da843eae2df7d3380417344b5cd91f291d4cbb1665da782"
+        },
+        "a7look": {
+          "path": "a7look/ricoh-gr-bleach-bypass.a7look",
+          "size_bytes": 1993,
+          "sha256": "b0a00f8beb6e8a2991657e96162a5a4e35363638d6ec2b1d186f7829340895e3"
+        },
+        "pmca_recipe_lab": {
+          "path": "pmca_recipe_lab/ricoh-gr-bleach-bypass.txt",
+          "size_bytes": 280,
+          "sha256": "9d56a8023930849b1719531176d0898bdfed6821a4e8bbe2b8ee49403604f630"
+        },
+        "pmca_lut_bin": {
+          "path": "pmca_lut_bin/ricoh-gr-bleach-bypass.bin",
+          "size_bytes": 4136,
+          "sha256": "4efa48fa8987e0e8467f6a16b9f383394a4e27667783f0add44f1f556b30563f"
+        }
+      }
+    },
+    {
+      "id": "ricoh-gr-retro",
+      "name": "GR Retro",
+      "zh_name": "理光 GR 復古 (Retro)",
+      "brand": "Ricoh GR",
+      "category": "Vintage / Faded",
+      "is_monochrome": false,
+      "artifacts": {
+        "cube_17": {
+          "path": "cube_17/ricoh-gr-retro.cube",
+          "size_bytes": 132777,
+          "sha256": "c9559dc4b84c626c06e81d15aa78afecfe7871cf6b481189229fbb0320aa9b91"
+        },
+        "a7look": {
+          "path": "a7look/ricoh-gr-retro.a7look",
+          "size_bytes": 1969,
+          "sha256": "6b96b632697ced56f41d8a6195beb3862585dcb0090da08f5d8b678bbc733619"
+        },
+        "pmca_recipe_lab": {
+          "path": "pmca_recipe_lab/ricoh-gr-retro.txt",
+          "size_bytes": 263,
+          "sha256": "e1cfd31cfcede4d37efcfc11764659f9b388926cb79eed296652c1d486c3a082"
+        },
+        "pmca_lut_bin": {
+          "path": "pmca_lut_bin/ricoh-gr-retro.bin",
+          "size_bytes": 4136,
+          "sha256": "997c8f2fc23ae1e3f8cdbd82828675384c342e3af59ea20cc7356efb628fbee1"
+        }
+      }
+    },
+    {
+      "id": "ricoh-gr-cross-process",
+      "name": "GR Cross Process",
+      "zh_name": "理光 GR 正負逆沖 (Cross Process)",
+      "brand": "Ricoh GR",
+      "category": "Experimental / Lo-Fi",
+      "is_monochrome": false,
+      "artifacts": {
+        "cube_17": {
+          "path": "cube_17/ricoh-gr-cross-process.cube",
+          "size_bytes": 132793,
+          "sha256": "fd3f1d03ea4756880f45e97d396f31fbe1f91e79e05552ea398dd49a61c41c0d"
+        },
+        "a7look": {
+          "path": "a7look/ricoh-gr-cross-process.a7look",
+          "size_bytes": 1999,
+          "sha256": "e908178f78ba3389741418f261190fc7ef0c51bc230871eccc12d4774583ff91"
+        },
+        "pmca_recipe_lab": {
+          "path": "pmca_recipe_lab/ricoh-gr-cross-process.txt",
+          "size_bytes": 276,
+          "sha256": "8e16ad652f136233484c187df1654eb43982f18ad5d71373e47cd8e85f78d00e"
+        },
+        "pmca_lut_bin": {
+          "path": "pmca_lut_bin/ricoh-gr-cross-process.bin",
+          "size_bytes": 4136,
+          "sha256": "647f9830e12f26c7877098cef8f0c70abd2be4ac52454b001a2f13845a37c8ce"
+        }
+      }
+    }
+  ]
+}

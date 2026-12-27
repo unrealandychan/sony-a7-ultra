@@ -1,0 +1,17 @@
+format: 3
+id: fuji-astia
+name: ASTIA / Soft
+brand: Fujifilm
+creative_style: Portrait
+style_contrast: -1
+style_saturation: 1
+style_sharpness: -1
+wb_mode: AWB
+wb_kelvin: 5600
+wb_ab: 1
+wb_gm: 1
+ev: +0.3
+dro: Lv3
+picture_effect: Off
+gamma: Still
+color_mode: Still

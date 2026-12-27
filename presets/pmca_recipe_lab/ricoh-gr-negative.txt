@@ -1,0 +1,17 @@
+format: 3
+id: ricoh-gr-negative
+name: GR Negative Film
+brand: Ricoh GR
+creative_style: Neutral
+style_contrast: 0
+style_saturation: -1
+style_sharpness: 0
+wb_mode: Daylight
+wb_kelvin: 5700
+wb_ab: 2
+wb_gm: -1
+ev: +0.0
+dro: Lv4
+picture_effect: Off
+gamma: Cine2
+color_mode: Still

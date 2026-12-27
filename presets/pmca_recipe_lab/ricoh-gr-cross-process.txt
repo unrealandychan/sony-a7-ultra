@@ -1,0 +1,17 @@
+format: 3
+id: ricoh-gr-cross-process
+name: GR Cross Process
+brand: Ricoh GR
+creative_style: Vivid
+style_contrast: 3
+style_saturation: 2
+style_sharpness: 0
+wb_mode: CustomK
+wb_kelvin: 5700
+wb_ab: 2
+wb_gm: -4
+ev: +0.0
+dro: Lv2
+picture_effect: Off
+gamma: Still
+color_mode: Vivid

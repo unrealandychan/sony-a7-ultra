@@ -1,0 +1,17 @@
+format: 3
+id: fuji-eterna
+name: ETERNA / Cinema
+brand: Fujifilm
+creative_style: Neutral
+style_contrast: -3
+style_saturation: -3
+style_sharpness: -2
+wb_mode: CustomK
+wb_kelvin: 5200
+wb_ab: -1
+wb_gm: -1
+ev: +0.0
+dro: Lv5
+picture_effect: Off
+gamma: Cine4
+color_mode: Cinema

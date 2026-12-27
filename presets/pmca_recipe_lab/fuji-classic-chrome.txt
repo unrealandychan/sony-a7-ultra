@@ -1,0 +1,17 @@
+format: 3
+id: fuji-classic-chrome
+name: Classic Chrome
+brand: Fujifilm
+creative_style: Neutral
+style_contrast: 2
+style_saturation: -2
+style_sharpness: 0
+wb_mode: Daylight
+wb_kelvin: 5600
+wb_ab: 2
+wb_gm: -1
+ev: +0.0
+dro: Lv3
+picture_effect: Off
+gamma: Still
+color_mode: Autumn

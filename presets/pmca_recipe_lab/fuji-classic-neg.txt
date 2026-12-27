@@ -1,0 +1,17 @@
+format: 3
+id: fuji-classic-neg
+name: Classic Negative
+brand: Fujifilm
+creative_style: Deep
+style_contrast: 3
+style_saturation: -1
+style_sharpness: 0
+wb_mode: CustomK
+wb_kelvin: 5800
+wb_ab: 3
+wb_gm: -2
+ev: -0.3
+dro: Lv2
+picture_effect: Off
+gamma: Still
+color_mode: Pro

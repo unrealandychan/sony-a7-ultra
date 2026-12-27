@@ -1,0 +1,19 @@
+{
+  "schema": "a7c2-creative-look/1",
+  "id": "ricoh-gr-cross-process",
+  "name": "GR Cross Process",
+  "zh_name": "理光 GR 正負逆沖 (Cross Process)",
+  "brand": "Ricoh GR",
+  "target": {
+    "model": "ILCE-7CM2",
+    "firmware": "2.01"
+  },
+  "base_look": "ST",
+  "table_format": "native-5x9x9-s7-planar",
+  "table_dims": [
+    5,
+    9,
+    9
+  ],
+  "table_base64": "BgUEBAQCAgMDBQUEBAQCAgMDBQQEBAQCAgMDBQQEBAQCAgMDBQQEBAQCAgMDAwMDAwMCAgMEAwICAgMCAgMEAgICAgICAwQFAQABAgICAgQECQkIBQMBAP/7CQgHBQIBAP/7CQgHBAIBAP/7CAcGBAIBAP/9BwYFAwEA//7/BgUEAgAA//8BBQQDAQD//gIBBAMCAP/+/gQAAwIB//79AAQACwsHBgQDAf79CwsHBQQDAf79CwoGBQQCAP38CQkFBAIB//z7CAgEAwIA//v6CAcEAgEA/vr6BwYDAQD//fn4BgYCAQD+/Pj3BgYCAf/+/Pj3APwBBQQDAgIBAPwCBAQCAgEA//0DAwIBAAD//wADAwIBAP/+AQMDAgIA//79AwICAgH//v38BQICAgH//fz7BgMCAgH//fz7BgMCAgH//fz7+/3+/v7+AAEB+/z9/v7+/wAA+/3+/v7+/wAA/P3+//3+//8A/P3+/v3+/v///P3+/v3+/////P3+/v3+///+/P3+/v7+///+/P3+//7///7+/f3+/v8BAQEB/f3+//8BAQEB/f7+/wABAQEB/f7+/wABAQEB/v7/AAABAQEB/wABAQIDAgICAgMEBQUFBQQEBQYHBwcHBwYGBQUFBAQEBAMD+/v8/f//AAEE+/z8/v//AAIF+/z8/v//AAIF+vv7/f7/AQIE+fr7/gABAwQE/P7/AQMEBgYG/wECBAYHCAcIAAECBAQFBQID/v//AAEBAP4A+vr8/f7+/wEB+vr8/f7+AAEC+Pj6+/z8/f8A8/T3+fv9/wED9/j7/P4AAgUG+fr9/wEDBQgJ+vv+/wEDBAYH+vv+/wABAgQF+vv+AAABAgQFAAIA/v7+/////f/7+vr7+/z89vf19vf5+vv8+fn4+fr8/f8A+vn6+/z+AAED+Pn6+/z+AAED9/n6+/z+AAIC9vn6+/3/AQID9vn6/P3/AQID/v38/Pz8+/v6+Pj39/f39/f4+/r6+fr6+vr7/Pz7+/z8/Pz9+/r6+vv7+/z9+/r6+vv7/Pz9+/r6+vv7/P3++/r6+vv7/P3++/r6+vv8/P3+/P39/v7+AgUH/f39/v7/AgUH/f39/v7/AgUH/f3+/v7/AgUH/f3+/v3/AgUH/v7+/v7/AgUH/v7//v4AAwYH//////8AAwYHAAAA//8BBAYI+vv7+fsABQgD+vv7+fsABQgD+vv8+fwBBgkD+/v8+fwBBgkC/Pz9+v4DBwoB/P39+/8ECAr//f3+/AAFCQn//v7//gIGCgkA/v///wIHCgkA+fnz9vv/AgEC+fnz9vsAAwEC+fnz9/wBBAIC+vr0+f4CBQID+/v2+v8EBgME+/v3+wAFCAQE/Pz4/QIGCQUF/Pz5/QIHCgUF/Pz5/gMICgUGAPb3+Pz9/v7/APb2+fz+/v8AAfb2+v7/AAABAfX3+/8AAAEBAPT4/AACAQEC/vX5/QEDAgID/fX5/gIDAgID/Pb5/gIEAgMD/Pb6/gIEAgMD9/r9/v39/P39+Pv9//7+/v7++Pv+////////+fv+/wD/AAAA+fz+AAAAAQEB+fz+AAAAAQEB+fz+AAABAQEB+fz+AAABAQEB+fz+AAABAQEB"
+}

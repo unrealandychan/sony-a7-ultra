@@ -1,3 +1,10 @@
+> ### ⚡ Sony A7 Ultra — Unified Cross-Generation A7 Toolkit
+> Built on top of **PMCA-RE RELOADED**, adding **RAM-only Open Gate workflows** (A7 IV / A7C II / A7S III), **anti-brick safety gates** (FW lock, PMCA XML-icon bootloop check, JP CN-font guard), and a **16-recipe Fujifilm & Ricoh GR Film Engine** (`.cube`, `.a7look`, Recipe Lab v3, `sonyalpha-film` `.bin`).
+>
+> 👉 **[Sony A7 Ultra Flagship README (EN / 雙語總覽)](README_A7_ULTRA.md)** · **[繁體中文完整指南](docs/A7_ULTRA_GUIDE.zh-TW.md)** · **[Safety & Recovery Manual](docs/SAFETY_AND_RECOVERY.md)**
+>
+> ---
+
 <p align="center">
   <img src="crates/pmca-gui/src-tauri/icons/icon.png" width="112" alt="PMCA-RE RELOADED logo">
 </p>

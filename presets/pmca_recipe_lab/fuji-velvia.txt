@@ -1,0 +1,17 @@
+format: 3
+id: fuji-velvia
+name: Velvia / Vivid
+brand: Fujifilm
+creative_style: Vivid
+style_contrast: 3
+style_saturation: 3
+style_sharpness: 1
+wb_mode: Daylight
+wb_kelvin: 5400
+wb_ab: 1
+wb_gm: 1
+ev: -0.3
+dro: Off
+picture_effect: Off
+gamma: Still
+color_mode: Vivid

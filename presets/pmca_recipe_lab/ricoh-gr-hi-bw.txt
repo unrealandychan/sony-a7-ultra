@@ -1,0 +1,17 @@
+format: 3
+id: ricoh-gr-hi-bw
+name: GR Hi-Contrast B&W
+brand: Ricoh GR
+creative_style: B&W
+style_contrast: 3
+style_saturation: 0
+style_sharpness: 3
+wb_mode: AWB
+wb_kelvin: 5500
+wb_ab: 0
+wb_gm: 0
+ev: -0.7
+dro: Off
+picture_effect: HCMono
+gamma: Still
+color_mode: B&W

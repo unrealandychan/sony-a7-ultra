@@ -1,0 +1,17 @@
+format: 3
+id: fuji-nostalgic-neg
+name: Nostalgic Negative
+brand: Fujifilm
+creative_style: Autumn
+style_contrast: 1
+style_saturation: 1
+style_sharpness: -1
+wb_mode: CustomK
+wb_kelvin: 6000
+wb_ab: 3
+wb_gm: 1
+ev: +0.0
+dro: Lv4
+picture_effect: Off
+gamma: Cine2
+color_mode: Still

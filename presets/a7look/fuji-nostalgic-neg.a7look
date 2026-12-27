@@ -1,0 +1,19 @@
+{
+  "schema": "a7c2-creative-look/1",
+  "id": "fuji-nostalgic-neg",
+  "name": "Nostalgic Negative",
+  "zh_name": "懷舊負片 (Nostalgic Neg)",
+  "brand": "Fujifilm",
+  "target": {
+    "model": "ILCE-7CM2",
+    "firmware": "2.01"
+  },
+  "base_look": "ST",
+  "table_format": "native-5x9x9-s7-planar",
+  "table_dims": [
+    5,
+    9,
+    9
+  ],
+  "table_base64": "AwQEBAQEBQUFAwQEBAQFBQUFAwQEBAQFBQUFBAQEBAQFBQUFBAQEBAQFBQUFAwMDAwQEBAQEAgICAwMDAwMDAgICAgICAgICAQEBAgIBAQEBAgIDAwQEBAQCAgMDAwQEBAQCAgMDAwQEBQQDAgMDAwQEBAQCAgICAwMEBAMCAQECAgIDAwMCAQEBAQICAgIBAAEBAAEBAQEAAAABAAABAQEA/wABAgMDAwIC/wABAgMDAwIC/wABAgMDAwIC/wABAgIDAgEC/wAAAQICAgEB////AAEBAQAB/v///wAAAP8A/v///wAAAP///////wAAAP//+/z9/wAAAAAB+/z9/wAA/wAB+vv9/v8A/wAA+vv9/v///wAA+vv8/v7+//8A+vr8/f7+/v7/+vv8/f7+/v7/+/v8/f7+/v7/+/v9/v7+/v///Pz8/Pr6+/z9+/v7+/r6+/z9+vr7+vn6+/z9+fn6+fn6+/z9+Pj5+Pj5+vv8+Pj5+Pj6+/z8+Pj5+Pn6+/z9+Pj5+fn6+/z9+Pj5+fr7/P39AP/////+/f39///////+/f39///////+/f39///////+/f39///////+/f39///////+/f38///////+/f38/v7+/v79/Pz7+/v7+/v7+vn5AAAA//7+/v7/AAAA//7+/v7/AAAA//7+/v7/AAAA//79/f39AAAA//7+/fz9AAD///79/fz8/v7+/v38+/v7/Pv7/Pv6+fj4+/r6+/r5+Pj4AgEA///+/v//AgEA//7+/v//AQEA//79/f39AQEA//79/f39AQAA//79/Pz8///+/fz8+/v7/Pz8+/r5+Pj4+/v7+vn4+Pj4+/v7+vn4+Pj4BAMCAQAAAAAABAMB//7+/v79BAIB//7+/v39AwIA//79/f39AQD//fz8+/v7/v38+vn5+fj4/v37+vn4+Pj4/f37+vn4+Pj4/fz7+vn4+Pj4AgEBAAAAAP//AwEBAAAAAP/+AgEAAP////7+AQD//v7+/fz8/v38+/v6+vn5/v38+/v6+vn5/v38+/r6+fn5/v38+/r6+fn5/v38+/r5+fn4AQEBAQECAwQDAQEBAQECAwQDAQEBAQECAwQDAQEBAQECAwQDAQEBAQECAwQDAAAAAAABAgMC//////8AAQIB////////AAEB/wAAAAD/AAEAAQEBAQIDBAP+AQEBAQIDBAP+AQEBAQIDBAP+AQEBAQIDBAP/AAAAAAECAwL//////wABAgH//////gABAQD/AAAA/v8AAAD+AAAA/v8AAAD+AwIDAwQEA///AwICAwQEA///AgICAwQEA///AQEBAgMDAv//AQAAAQICAf//AQD/AAEBAP//AQH/AAAA//7+AQH+AAAA//7+AQH+/wAA//7+BQYHBwYEAAAABQYGBgYEAAAABAUFBQUDAAAABAQEBAMCAAAABAIDAwMBAP//BAICAgIA////BAECAgIA////AwECAgEA///+AwEBAgEA///+BggICAQEAwMCBQcHBwQEAwICBQYGBgQEAwICBAUGBQQDAgIBAwUFBQMCAgEAAwUFBQMCAQEAAwUFBQMCAQAAAwUFBQIBAQAAAwUFBAIBAQAA"
+}

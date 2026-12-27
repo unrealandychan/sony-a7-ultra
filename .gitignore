@@ -62,3 +62,8 @@ updater.key.pub
 *.pmcaplugin
 *.fdat
 !/updatershell/bodyfs/*.fdat
+
+# Sony A7 Ultra
+__pycache__/
+*.py[cod]
+.a7ultra_cache/

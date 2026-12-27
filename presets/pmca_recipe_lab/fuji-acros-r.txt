@@ -1,0 +1,17 @@
+format: 3
+id: fuji-acros-r
+name: ACROS + R Filter
+brand: Fujifilm
+creative_style: B&W
+style_contrast: 3
+style_saturation: 0
+style_sharpness: 2
+wb_mode: AWB
+wb_kelvin: 5500
+wb_ab: 0
+wb_gm: 0
+ev: -0.3
+dro: Lv2
+picture_effect: Off
+gamma: Still
+color_mode: B&W

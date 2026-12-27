@@ -1,0 +1,17 @@
+format: 3
+id: ricoh-gr-bleach-bypass
+name: GR Bleach Bypass
+brand: Ricoh GR
+creative_style: Neutral
+style_contrast: 3
+style_saturation: -3
+style_sharpness: 2
+wb_mode: CustomK
+wb_kelvin: 5000
+wb_ab: -2
+wb_gm: 0
+ev: -0.3
+dro: Lv1
+picture_effect: Off
+gamma: Cine4
+color_mode: Cinema

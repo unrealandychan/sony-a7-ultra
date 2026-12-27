@@ -1,0 +1,17 @@
+format: 3
+id: fuji-classic-cuban-neg
+name: Classic Cuban Negative
+brand: Fujifilm
+creative_style: Deep
+style_contrast: 2
+style_saturation: 0
+style_sharpness: -1
+wb_mode: CustomK
+wb_kelvin: 6300
+wb_ab: 4
+wb_gm: -3
+ev: -0.3
+dro: Lv3
+picture_effect: Off
+gamma: Cine4
+color_mode: Pro
