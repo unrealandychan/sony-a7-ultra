@@ -115,11 +115,11 @@ def _build_synthetic_tiff(
         mn_len = len(buf) - mn_off
 
     # Fill IFD0
-    def _pack_entry(tag: int, ftype: int, count: int, val_or_off: int, raw: bytes | None = None) -> bytes:
+    def _pack_entry(tag: int, ftype: int, count: int, value_or_offset: int, raw: bytes | None = None) -> bytes:
         if raw is not None and len(raw) <= 4:
             padded = raw.ljust(4, b"\x00")
             return struct.pack(f"{endian}HHI", tag, ftype, count) + padded
-        return struct.pack(f"{endian}HHII", tag, ftype, count, val_or_off)
+        return struct.pack(f"{endian}HHII", tag, ftype, count, value_or_offset)
 
     ifd0_bytes = bytearray()
     ifd0_bytes.extend(struct.pack(f"{endian}H", 4))

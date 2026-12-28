@@ -147,7 +147,7 @@ def _parse_ifd(
         if cursor + 12 > len(tiff):
             break
         tag, field_type, count = struct.unpack(f"{endian}HHI", tiff[cursor : cursor + 8])
-        val_or_off_bytes = tiff[cursor + 8 : cursor + 12]
+        value_or_offset_bytes = tiff[cursor + 8 : cursor + 12]
         cursor += 12
 
         unit_size = _TIFF_TYPE_SIZES.get(field_type)
@@ -155,9 +155,9 @@ def _parse_ifd(
             continue
         total_bytes = unit_size * count
         if total_bytes <= 4:
-            raw = val_or_off_bytes[:total_bytes]
+            raw = value_or_offset_bytes[:total_bytes]
         else:
-            offset = struct.unpack(f"{endian}I", val_or_off_bytes)[0]
+            offset = struct.unpack(f"{endian}I", value_or_offset_bytes)[0]
             abs_off = base_offset + offset
             if abs_off + total_bytes <= len(tiff):
                 raw = tiff[abs_off : abs_off + total_bytes]
