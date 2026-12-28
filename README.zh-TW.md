@@ -12,6 +12,8 @@
   <img src="https://img.shields.io/badge/Film%20Engine-16%20Fuji%20%26%20Ricoh%20GR-e05d44?style=flat-square" alt="16 Fuji & Ricoh GR Recipes">
 </p>
 
+> ⚠️ **僅供教育與研究用途聲明（Educational Use Only）**：本專案**僅供教育學習、學術交流與技術研究用途**，嚴禁任何商業用途。請勿用於關鍵任務或不可承擔風險的設備；任何相機設定調整或實驗操作均由使用者自行承擔風險與法律責任。
+>
 > 📖 **完整操作手冊**：[docs/A7_ULTRA_GUIDE.zh-TW.md](docs/A7_ULTRA_GUIDE.zh-TW.md)
 > 🛡️ **防變磚與救磚手冊**：[docs/SAFETY_AND_RECOVERY.md](docs/SAFETY_AND_RECOVERY.md)
 > 🌐 **英文旗艦文件**：[README_A7_ULTRA.md](README_A7_ULTRA.md) · **上游核心專案**：[`masterflai/pmca-re-reloaded`](README.md) (MIT)

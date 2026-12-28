@@ -5,6 +5,8 @@
 >
 > 👉 **[English Flagship README](README_A7_ULTRA.md)** · **[繁體中文 README](README.zh-TW.md)** · **[简体中文 README](README.zh-CN.md)** · **[Safety & Recovery Manual](docs/SAFETY_AND_RECOVERY.md)**
 >
+> ⚠️ **Educational & Research Use Only**: This project is provided **strictly for educational, academic, and technical research purposes only**. It is not intended for commercial use, unauthorized warranty circumvention, or production-critical devices. All camera modifications are performed entirely at your own risk.
+>
 > ---
 
 <p align="center">

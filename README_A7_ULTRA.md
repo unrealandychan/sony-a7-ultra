@@ -12,6 +12,8 @@
   <img src="https://img.shields.io/badge/Film%20Engine-16%20Fuji%20%26%20Ricoh%20GR-e05d44?style=flat-square" alt="16 Fuji & Ricoh GR Recipes">
 </p>
 
+> ⚠️ **Educational & Research Use Only**: This project is created and distributed **strictly for educational, learning, and technical research purposes only**. Do not use it for commercial purposes or on mission-critical hardware. You are solely responsible for compliance with local laws, manufacturer terms, and any risk to your equipment.
+>
 > 📖 **Traditional Chinese Guide (繁體中文)**: [README.zh-TW.md](README.zh-TW.md) · [docs/A7_ULTRA_GUIDE.zh-TW.md](docs/A7_ULTRA_GUIDE.zh-TW.md)
 > 📖 **Simplified Chinese Guide (简体中文)**: [README.zh-CN.md](README.zh-CN.md)
 > 🛡️ **Anti-Brick & Recovery Manual**: [docs/SAFETY_AND_RECOVERY.md](docs/SAFETY_AND_RECOVERY.md)
